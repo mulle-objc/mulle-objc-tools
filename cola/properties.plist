@@ -9,13 +9,12 @@
       user="mulle-objc";
       repo="mulle-objc-tools";
       homepage="https://github.com/mulle-objc/mulle-objc-tools";
-      version="0.25.0";
       license="BSD-3-Clause";
    };
    dependencies =
    (
       {
-         description="⏩ A fast, portable Objective-C runtime written 100% in C11";
+         description="⏩ A fast, portable Objective-C runtime written 100% in C";
          domain="github";
          name="mulle-objc-runtime";
          repo="mulle-objc-runtime";
